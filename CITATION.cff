@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this companion archive, please cite the manuscript referenced under preferred-citation."
+title: "Companion archive for: Learning What to Allow: Mining Shell Allow-Lists for Coding-Agent Harnesses from Execution Logs"
+type: software
+repository-code: "https://github.com/thejesh23/shell-allowlist-mining-companion"
+license: CC-BY-4.0
+authors:
+  - family-names: Avula
+    given-names: Thejesh
+    orcid: "https://orcid.org/0009-0009-6219-9071"
+    affiliation: "Microsoft Corporation, Seattle, WA, USA"
+preferred-citation:
+  type: article
+  title: "Learning What to Allow: Mining Shell Allow-Lists for Coding-Agent Harnesses from Execution Logs"
+  authors:
+    - family-names: Avula
+      given-names: Thejesh
+  year: 2026
+  journal: "Vietnam Journal of Computer Science (manuscript)"
